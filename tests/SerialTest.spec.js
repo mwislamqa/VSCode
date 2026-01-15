@@ -19,7 +19,7 @@ test.afterAll(async () => {
    
 
 
-test('runs second', async () => {
+test('runs second', async ({page}) => {
     await page.getByText('Get Started').click();
 });
 test('runs third', async () => {

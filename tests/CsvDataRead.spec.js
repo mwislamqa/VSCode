@@ -5,7 +5,7 @@ import { parse } from 'csv-parse/sync';
 
 //npm install --save csv-parse    need to install
 const records = parse(
-    fs.readFileSync('e2e/data/userData.csv'),
+    fs.readFileSync('e2e/qa/userData.csv'),
     {
         columns: true,
         skip_empty_lines: true

@@ -30,4 +30,15 @@ test('file download in playwright', async ({ page }, testInfo) => {
     expect(await downloadPath).toBe('info.txt');
     await testInfo.attach('downloaded-file', { path: downloadPath });
 
+
+
+
+//     // Start waiting for download before clicking. Note no await.
+// const downloadPromise = page.waitForEvent('download');
+// await page.getByText('Download file').click();
+// const download = await downloadPromise;
+
+// // Wait for the download process to complete and save the downloaded file somewhere.
+// await download.saveAs('/path/to/save/at/' + download.suggestedFilename());
+
 })

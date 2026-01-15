@@ -18,7 +18,7 @@ import path from 'path';
         }
 
 
-        async launchUrl() {
+        async  launchUrl() {
             await this.page.goto("https://www.saucedemo.com/")
 
         }
