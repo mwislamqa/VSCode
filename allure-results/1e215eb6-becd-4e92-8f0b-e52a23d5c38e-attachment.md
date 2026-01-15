@@ -1,0 +1,371 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - dialog "We use cookies" [ref=e2]:
+    - generic [ref=e3]:
+      - paragraph [ref=e5]: We use cookies
+      - paragraph [ref=e7]:
+        - text: We use cookies and other tracking technologies to improve your browsing experience on our website, to show you personalized content and targeted ads, to analyze our website traffic, and to understand where our visitors are coming from.
+        - link "Privacy Policy" [ref=e9]:
+          - link "Privacy Policy" [ref=e10] [cursor=pointer]:
+            - /url: https://support.filemail.com/en/articles/9756652-privacy-policy
+      - generic [ref=e11]:
+        - button "I agree" [ref=e12] [cursor=pointer]
+        - button "Change my preferences" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - banner [ref=e15]:
+      - navigation "Main" [ref=e17]:
+        - link "logo" [ref=e18] [cursor=pointer]:
+          - /url: https://www.filemail.com
+          - img "logo" [ref=e19]
+        - list [ref=e21]:
+          - listitem [ref=e22]:
+            - button "Apps" [ref=e23] [cursor=pointer]
+          - listitem [ref=e24]:
+            - button "Features" [ref=e25] [cursor=pointer]
+          - listitem [ref=e26]:
+            - button "Customize" [ref=e27] [cursor=pointer]
+          - listitem [ref=e28]:
+            - button "MFT Features" [ref=e29] [cursor=pointer]
+          - listitem [ref=e30]:
+            - button "Security" [ref=e31] [cursor=pointer]
+          - listitem [ref=e32]:
+            - button "Industries" [ref=e33] [cursor=pointer]
+          - listitem [ref=e34]:
+            - button "Plans" [ref=e35] [cursor=pointer]
+        - generic [ref=e37]:
+          - link "Log In" [ref=e38] [cursor=pointer]:
+            - /url: https://app.filemail.com
+            - generic [ref=e39]: Log In
+          - link "Sign Up" [ref=e40] [cursor=pointer]:
+            - /url: /price-plans-comparison
+            - generic [ref=e41]: Sign Up
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: Fast, Secure, Anonymous
+          - generic [ref=e48]:
+            - heading "Upload Files Free Up To 5 GB" [level=1] [ref=e49]
+            - paragraph [ref=e50]: Upload files, documents, videos, music, pictures, if it’s digital, you can upload and share the download link.
+        - generic [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+          - generic [ref=e58]: Send your files & folders here
+          - generic [ref=e59]: Click or Drag & Drop
+          - img "fileUploader" [ref=e60]
+          - img "fileUploader" [ref=e61]
+        - generic [ref=e63]:
+          - generic [ref=e64]: 3 Easy Steps To Share Your Files
+          - heading "How To Upload Large Files & Folders Using Filemail" [level=2] [ref=e66]
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - figure [ref=e73]:
+              - img "select files of any type" [ref=e74]
+            - generic [ref=e75]:
+              - generic [ref=e76]: Step 1
+              - generic [ref=e77]:
+                - heading "Choose Files & Folders" [level=3] [ref=e78]
+                - paragraph [ref=e79]: Browse and select the files you want to upload. Or, you can drag and drop your files. You can even leave a message on the download page.
+          - generic [ref=e80]:
+            - figure [ref=e83]:
+              - img "upload files" [ref=e84]
+            - generic [ref=e85]:
+              - generic [ref=e86]: Step 2
+              - generic [ref=e87]:
+                - heading "Upload Your Files" [level=3] [ref=e88]
+                - paragraph [ref=e89]: Once you select the files, we’ll start uploading them. With end-to-end encryption and a secure file hosting solution, your files are safe.
+          - generic [ref=e90]:
+            - figure [ref=e93]:
+              - img "share the download link" [ref=e94]
+            - generic [ref=e95]:
+              - generic [ref=e96]: Step 3
+              - generic [ref=e97]:
+                - heading "Share The Download Link" [level=3] [ref=e98]
+                - paragraph [ref=e99]: After the upload is complete, we host your files in the cloud. You'll get a direct link to your stored files. You can share the link with whoever, wherever.
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e104]: Need To Upload Files Larger Than 5 GB?
+            - generic [ref=e105]: With Our Paid Plans You Can Upload From 250 GB To Any File Size
+          - link "Check Out Our Paid Plans" [ref=e106] [cursor=pointer]:
+            - /url: /price-plans-comparison
+            - generic [ref=e107]: Check Out Our Paid Plans
+        - generic [ref=e109]:
+          - generic [ref=e110]: Highlights Of Our Free Service
+          - heading "Benefits Of Using Filemail To Share Big Files" [level=2] [ref=e111]
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - img [ref=e116]
+              - heading "Upload Large Files" [level=3] [ref=e119]
+              - paragraph [ref=e121]: You can upload large files or folders of up to 5 GB in size, for free. We'll then give you a shareable link that you can share as you please.
+            - generic [ref=e122]:
+              - img [ref=e125]
+              - heading "Anonymous File Upload" [level=3] [ref=e128]
+              - paragraph [ref=e130]:
+                - text: We offer a no-account required
+                - link "file sharing" [ref=e131] [cursor=pointer]:
+                  - /url: https://www.filemail.com/file-sharing
+                - text: service. You don't need to register and create an account, to upload and share files.
+            - generic [ref=e132]:
+              - img [ref=e135]
+              - heading "Ad-Free File Upload" [level=3] [ref=e138]
+              - paragraph [ref=e140]:
+                - text: When we say you can
+                - link "send large files for free" [ref=e141] [cursor=pointer]:
+                  - /url: https://www.filemail.com/
+                - text: ", we mean completely free. Free of cost, free of ads, free of distractions."
+            - generic [ref=e142]:
+              - img [ref=e145]
+              - heading "Fast Transfer Rates" [level=3] [ref=e148]
+              - paragraph [ref=e150]:
+                - text: We don't cap
+                - link "file transfer" [ref=e151] [cursor=pointer]:
+                  - /url: https://www.filemail.com/large-file-transfer
+                - text: rates. We have servers distributed globally, and we transfer large files to the server nearest to your location.
+            - generic [ref=e152]:
+              - img [ref=e155]
+              - heading "Secure File Upload" [level=3] [ref=e158]
+              - paragraph [ref=e160]: Your files are transferred securely onto our server, thanks to end-to-end encryption via HTTPS, TLS1.2, and SHA256.
+            - generic [ref=e161]:
+              - img [ref=e164]
+              - heading "On All Platforms" [level=3] [ref=e167]
+              - paragraph [ref=e169]: You can upload files to Filemail your way. Use a browser, Windows desktop app, Mac desktop app, iOS app, or our Android app.
+            - generic [ref=e170]:
+              - img [ref=e173]
+              - heading "Anti-Virus Protection" [level=3] [ref=e176]
+              - paragraph [ref=e178]: We scan all files uploaded to Filemail for viruses and malware. This means others will download the exact file you wanted to share.
+            - generic [ref=e179]:
+              - img [ref=e182]
+              - heading "Established Business" [level=3] [ref=e186]
+              - paragraph [ref=e188]: We've helped people upload and share since 2008. We are not a side-project, nor are running on donations. We are not in Beta.
+        - generic [ref=e190]:
+          - generic [ref=e191]: FAQ
+          - heading "Customers Ask, We Answer" [level=2] [ref=e192]
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - button "How long are files available for?" [ref=e195] [cursor=pointer]:
+                - img [ref=e197]
+                - generic [ref=e199]: How long are files available for?
+              - paragraph [ref=e201]: Our cloud storage service hosts your files for 7 days. We will automatically delete your files after the 7th day.
+            - generic [ref=e202]:
+              - button "How can you make your files available for longer?" [ref=e203] [cursor=pointer]:
+                - img [ref=e205]
+                - generic [ref=e207]: How can you make your files available for longer?
+              - paragraph [ref=e209]: With one of our paid plans, you get more storage space, and can share large files for much longer.
+            - generic [ref=e210]:
+              - button "How secure are your large file transfers?" [ref=e211] [cursor=pointer]:
+                - img [ref=e213]
+                - generic [ref=e215]: How secure are your large file transfers?
+              - generic [ref=e216]:
+                - paragraph [ref=e217]: We encrypt all traffic between your device and our cloud. We scan all files with anti-virus and malware software.
+                - paragraph [ref=e218]: We even offer the ability to password protect your files with any of our paid plans.
+            - generic [ref=e219]:
+              - button "Are there any download limits?" [ref=e220] [cursor=pointer]:
+                - img [ref=e222]
+                - generic [ref=e224]: Are there any download limits?
+              - paragraph [ref=e226]: No, there are no download limits. Your shared files can be downloaded as many times as you want, by as many people as you want. We will notify you when someone downloads the file. The only restriction is, the files are no longer available after 7 days.
+            - generic [ref=e227]:
+              - button "Are there any file upload limits?" [ref=e228] [cursor=pointer]:
+                - img [ref=e230]
+                - generic [ref=e232]: Are there any file upload limits?
+              - generic [ref=e233]:
+                - paragraph [ref=e234]: You can upload as many files and folders as you want per transfer session for free. The total transfer size can not exceed 5 GB. You get 2 upload sessions in 24 hours.
+                - paragraph [ref=e235]: All our paid plans permit you unlimited upload sessions, and you can upload large files of any size.
+                - paragraph [ref=e236]: On our Pro plan the maximum file size can be 250 GB. With our business plan, there is no file size limit.
+            - generic [ref=e237]:
+              - button "What types of files can you upload?" [ref=e238] [cursor=pointer]:
+                - img [ref=e240]
+                - generic [ref=e242]: What types of files can you upload?
+              - paragraph [ref=e244]: We have no restrictions about the type of file, so you can upload any type. From large video files in raw formats, uncompressed image files, to application specific native formats, we've got you covered. What we don’t permit are any files that contravene our Terms Of Use.
+            - generic [ref=e245]:
+              - button "How to upload faster?" [ref=e246] [cursor=pointer]:
+                - img [ref=e248]
+                - generic [ref=e250]: How to upload faster?
+              - generic [ref=e251]:
+                - paragraph [ref=e252]: Uploading via a browser is TCP-based, which can be slower than you would like. It uses only a fraction of your speed. Traffic conditions and other users sharing the connection can also decrease transfer speed.
+                - paragraph [ref=e253]: To get faster transfer speeds, we recommend you use our UDP based desktop apps. It’s blistering fast.
+        - generic [ref=e255]:
+          - generic [ref=e256]: What Our Customers Say About Us
+          - heading "Client Testimonials" [level=2] [ref=e257]
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - img [ref=e260]
+              - blockquote [ref=e262]:
+                - paragraph [ref=e263]: For me, Filemail is the perfect companion for my media transferring needs. It’s quick, reliable and in my opinion far better than any other file transferring platform. A+
+                - generic [ref=e266]:
+                  - text: Matthew Ling
+                  - generic [ref=e267]: Zest Media Videography
+            - generic [ref=e268]:
+              - img [ref=e269]
+              - blockquote [ref=e271]:
+                - paragraph [ref=e272]: I have been using Filemail for several years with great satisfaction. It is a very fast service, especially with the Filemail Desktop application, both for uploading and for downloading. Furthermore you can easily upload files over 2 GB and the localization in Italian makes everything easy and immediate.
+                - generic [ref=e275]:
+                  - text: Fabio Dondina
+                  - generic [ref=e276]: BlueWin
+            - generic [ref=e277]:
+              - img [ref=e278]
+              - blockquote [ref=e280]:
+                - paragraph [ref=e281]: Filemail has solved all my file transfers problems I have had in the past. Fast reliable, friendly to use. Very happy with the service. We send our shows all over the world, Filemail is great help.
+                - generic [ref=e284]:
+                  - text: Jorge Elias Alarcon
+                  - generic [ref=e285]: Hollywood Channel
+        - generic [ref=e288]:
+          - generic [ref=e289]:
+            - generic [ref=e290]: Share Bigger Files & Much More
+            - generic [ref=e291]: Resume Transfers, Automatic Download, UDP Transfer Acceleration, Your Own Brandable Subdomain & More
+          - link "Price Plan Comparison" [ref=e292] [cursor=pointer]:
+            - /url: /price-plans-comparison
+            - generic [ref=e293]: Price Plan Comparison
+    - contentinfo [ref=e294]:
+      - generic [ref=e295]:
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - link "logo" [ref=e299] [cursor=pointer]:
+              - /url: https://www.filemail.com
+              - img "logo" [ref=e300]
+            - generic [ref=e301]: Join millions of people who share and collaborate using Filemail. We offer native secure file-sharing apps for all the major platforms. You can send and receive large files of any size, any format, be it videos, documents, images, whatever. Transfer files effortlessly via email or shareable links, whether on free or paid plans.
+            - generic [ref=e302]:
+              - link "twitter" [ref=e303] [cursor=pointer]:
+                - /url: https://twitter.com/Filemail
+                - img [ref=e304]
+              - link "facebook" [ref=e306] [cursor=pointer]:
+                - /url: https://www.facebook.com/Filemail
+                - img [ref=e307]
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: Company
+              - list [ref=e313]:
+                - listitem [ref=e314]:
+                  - link "About us" [ref=e315] [cursor=pointer]:
+                    - /url: /about-us
+                - listitem [ref=e316]:
+                  - link "Awards" [ref=e317] [cursor=pointer]:
+                    - /url: /resources/awards
+                - listitem [ref=e318]:
+                  - link "Help center" [ref=e319] [cursor=pointer]:
+                    - /url: https://support.filemail.com/
+            - generic [ref=e320]:
+              - generic [ref=e321]: Resources
+              - list [ref=e322]:
+                - listitem [ref=e323]:
+                  - link "Blog" [ref=e324] [cursor=pointer]:
+                    - /url: https://www.filemail.com/blog
+                - listitem [ref=e325]:
+                  - link "File sharing" [ref=e326] [cursor=pointer]:
+                    - /url: /file-sharing
+                - listitem [ref=e327]:
+                  - link "Large file transfer" [ref=e328] [cursor=pointer]:
+                    - /url: /large-file-transfer
+                - listitem [ref=e329]:
+                  - link "Send large files free" [ref=e330] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e331]:
+                  - link "Send large videos" [ref=e332] [cursor=pointer]:
+                    - /url: /resources/the-ultimate-guide-on-how-to-send-large-videos
+                - listitem [ref=e333]:
+                  - link "Affiliate program" [ref=e334] [cursor=pointer]:
+                    - /url: /resources/affiliate-program
+                - listitem [ref=e335]:
+                  - link "File Transfer Glossary" [ref=e336] [cursor=pointer]:
+                    - /url: /resources/file-transfer-glossary
+                - listitem [ref=e337]:
+                  - link "Trust Center" [ref=e338] [cursor=pointer]:
+                    - /url: /trust-center
+            - generic [ref=e339]:
+              - generic [ref=e340]: Plans
+              - list [ref=e341]:
+                - listitem [ref=e342]:
+                  - link "Basic" [ref=e343] [cursor=pointer]:
+                    - /url: /plans/basic
+                - listitem [ref=e344]:
+                  - link "Personal" [ref=e345] [cursor=pointer]:
+                    - /url: /plans/personal
+                - listitem [ref=e346]:
+                  - link "Pro" [ref=e347] [cursor=pointer]:
+                    - /url: /plans/pro
+                - listitem [ref=e348]:
+                  - link "Business" [ref=e349] [cursor=pointer]:
+                    - /url: /plans/business
+                - listitem [ref=e350]:
+                  - link "Enterprise MFT" [ref=e351] [cursor=pointer]:
+                    - /url: /plans/enterprise-managed-file-transfer
+                - listitem [ref=e352]:
+                  - link "Price plan comparison" [ref=e353] [cursor=pointer]:
+                    - /url: /price-plans-comparison
+            - generic [ref=e354]:
+              - generic [ref=e355]: Industries
+              - list [ref=e356]:
+                - listitem [ref=e357]:
+                  - link "Audio" [ref=e358] [cursor=pointer]:
+                    - /url: /use-cases/audio-file-sharing
+                - listitem [ref=e359]:
+                  - link "Finance" [ref=e360] [cursor=pointer]:
+                    - /url: /industry/secure-file-sharing-for-accountants-financial-services
+                - listitem [ref=e361]:
+                  - link "Healthcare-Medical" [ref=e362] [cursor=pointer]:
+                    - /url: /industry/healthcare-medical-file-sharing
+                - listitem [ref=e363]:
+                  - link "Legal" [ref=e364] [cursor=pointer]:
+                    - /url: /industry/legal-secure-file-sharing-for-law-firms
+            - generic [ref=e365]:
+              - generic [ref=e366]: Apps
+              - list [ref=e367]:
+                - listitem [ref=e368]:
+                  - link "Android" [ref=e369] [cursor=pointer]:
+                    - /url: /sharing-apps/android-file-transfer-app
+                - listitem [ref=e370]:
+                  - link "API" [ref=e371] [cursor=pointer]:
+                    - /url: /apps/filemail-api
+                - listitem [ref=e372]:
+                  - link "Desktop" [ref=e373] [cursor=pointer]:
+                    - /url: https://www.filemail.com/apps/desktop
+                - listitem [ref=e374]:
+                  - link "iPhone" [ref=e375] [cursor=pointer]:
+                    - /url: /sharing-apps/iphone-file-transfer-app
+                - listitem [ref=e376]:
+                  - link "Outlook" [ref=e377] [cursor=pointer]:
+                    - /url: /apps/outlook
+            - generic [ref=e378]:
+              - generic [ref=e379]: Legal
+              - list [ref=e380]:
+                - listitem [ref=e381]:
+                  - link "Terms of use" [ref=e382] [cursor=pointer]:
+                    - /url: https://support.filemail.com/en/articles/9756527-terms-and-conditions-of-use
+                - listitem [ref=e383]:
+                  - link "Privacy policy" [ref=e384] [cursor=pointer]:
+                    - /url: https://support.filemail.com/en/articles/9756652-privacy-policy
+                - listitem [ref=e385]:
+                  - link "Cookie policy" [ref=e386] [cursor=pointer]:
+                    - /url: https://support.filemail.com/en/articles/9756667-cookies-policy
+                - listitem [ref=e387]:
+                  - link "GDPR" [ref=e388] [cursor=pointer]:
+                    - /url: https://support.filemail.com/en/articles/1896082-filemail-gdpr
+            - generic [ref=e389]:
+              - generic [ref=e390]: Filemail Compared
+              - list [ref=e391]:
+                - listitem [ref=e392]:
+                  - link "File sharing sites compared" [ref=e393] [cursor=pointer]:
+                    - /url: /file-sharing-sites-compared
+                - listitem [ref=e394]:
+                  - link "MFT software compared" [ref=e395] [cursor=pointer]:
+                    - /url: /managed-file-transfer-software-comparison
+                - listitem [ref=e396]:
+                  - link "WeTransfer alternative" [ref=e397] [cursor=pointer]:
+                    - /url: /file-sharing-sites-compared/wetransfer-alternative
+                - listitem [ref=e398]:
+                  - link "TransferNow alternative" [ref=e399] [cursor=pointer]:
+                    - /url: /file-sharing-sites-compared/transfernow-alternative
+                - listitem [ref=e400]:
+                  - link "DropBox alternative" [ref=e401] [cursor=pointer]:
+                    - /url: /file-sharing-sites-compared/dropbox-alternative
+                - listitem [ref=e402]:
+                  - link "Massive.io alternative" [ref=e403] [cursor=pointer]:
+                    - /url: /file-sharing-sites-compared/massive-io-alternative
+        - generic [ref=e404]:
+          - generic [ref=e405]: © 2008 - 2026 Security Privacy | Terms © Filemail Inc.
+          - button "English" [ref=e408] [cursor=pointer]:
+            - generic [ref=e409]: English
+            - img [ref=e410]
+  - alert [ref=e412]
+  - iframe [ref=e413]:
+    
+```
